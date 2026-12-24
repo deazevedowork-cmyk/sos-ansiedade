@@ -79,6 +79,15 @@ footer .emergencia{background:rgba(255,255,255,.07);border:1px solid rgba(255,25
 .placeholder{border:2px dashed #c4d6de;border-radius:var(--radius);padding:26px;text-align:center;color:var(--muted);font-size:15px;background:#fff}
 .mock{width:100%;height:auto;border-radius:18px;display:block;margin:18px 0;box-shadow:0 14px 34px rgba(10,42,94,.18)}.item .mock{margin:0 0 14px}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1770089784096794');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'SOS Ansiedade - Cartas por Sintoma',content_type:'product',value:37.00,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1770089784096794&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -267,5 +276,8 @@ footer .emergencia{background:rgba(255,255,255,.07);border:1px solid rgba(255,25
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(b){b.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout',{content_name:'SOS Ansiedade - Cartas por Sintoma',value:37.00,currency:'BRL'});}});});
+</script>
 </body>
 </html>
