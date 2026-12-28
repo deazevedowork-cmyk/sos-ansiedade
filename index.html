@@ -342,5 +342,9 @@ fbq('track','ViewContent',{content_name:'SOS Ansiedade - Cartas por Sintoma',con
 <script>
 document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(b){b.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout',{content_name:'SOS Ansiedade - Cartas por Sintoma',value:37.00,currency:'BRL'});}});});
 </script>
+<script>
+(function(){var allowed=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','src','sck'];var params=new URLSearchParams(window.location.search);var entries=allowed.filter(function(k){return params.has(k);}).map(function(k){return [k,params.get(k)];});if(!entries.length)return;document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){try{var url=new URL(a.href);entries.forEach(function(e){if(!url.searchParams.has(e[0]))url.searchParams.set(e[0],e[1]);});a.href=url.toString();}catch(err){}});})();
+</script>
+<script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async></script>
 </body>
 </html>
