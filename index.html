@@ -192,6 +192,55 @@
   .emergencia a{flex:1;min-width:200px;text-align:center;text-decoration:none;font-weight:800;border-radius:12px;padding:14px}
   .emergencia .samu{background:var(--vermelho);color:#fff}
   .emergencia .cvv{background:var(--cor);color:#fff}
+
+  /* hero mobile refeito: mockup completo como imagem principal */
+  .hero-mockup{margin:6px 0 22px;border-radius:18px;overflow:hidden;border:1px solid var(--borda);box-shadow:0 24px 48px -24px rgba(15,92,110,.4);background:#073d4c;line-height:0}
+  .hero-mockup img{width:100%;height:auto;display:block}
+  .preco-topo{flex-wrap:wrap;justify-content:center;text-align:center}
+  html,body{overflow-x:clip}
+
+  /* carrossel infinito arrastavel (swipe + mouse), pausa no arraste */
+  .carrossel{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+  .carrossel.arrastando{cursor:grabbing}
+  .carrossel-trilha{animation:none;will-change:transform}
+  .carrossel img{pointer-events:none;-webkit-user-drag:none}
+  .carrossel-dica{text-align:center;font-size:13px;color:var(--cinza);margin-top:10px}
+
+  /* ---------- celular (~390px) ---------- */
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    section{padding:44px 0}
+    .faixa{font-size:12px;padding:9px 12px}
+    .hero{padding:28px 0 40px}
+    h1{font-size:34px;margin-bottom:12px}
+    h2{font-size:27px}
+    .sub{font-size:16.5px;margin-bottom:20px}
+    .hero-mockup{margin:2px -4px 18px;border-radius:14px}
+    .preco-topo{display:flex;width:100%;padding:12px 14px;font-size:16px;margin-bottom:14px}
+    .preco-topo b{font-size:30px}
+    .btn{font-size:17px;padding:17px 16px;min-height:56px;border-radius:14px}
+    .confianca{font-size:13px;gap:6px 14px;margin-top:14px}
+    .numeros{gap:8px;margin:22px 0}
+    .numero{padding:14px 4px}
+    .numero b{font-size:24px}
+    .numero span{font-size:12px}
+    .compara{grid-template-columns:1fr}
+    .bonus{grid-template-columns:84px 1fr;gap:12px;padding:12px}
+    .mockups{gap:10px}
+    .capa-card{width:168px}
+    .carrossel{margin:22px -16px 4px}
+    .plano{padding:24px 16px}
+    .plano .preco{font-size:46px}
+    .ancoragem{padding:16px}
+    .ancoragem li{font-size:14px}
+    .emergencia{flex-direction:column}
+    .emergencia a{min-width:0;width:100%}
+    .demo-app video{width:min(320px,88vw)}
+    .selo-img{width:160px;height:160px}
+    summary{padding:16px 44px 16px 16px}
+    details p{padding:0 16px 16px}
+    .fixo{padding:10px 12px}
+  }
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -212,12 +261,11 @@ fbq('track','ViewContent',{content_name:'SOS Ansiedade - Cartas por Sintoma',con
   <div class="wrap centro">
     <span class="etiqueta">Produto digital • Acesso imediato no celular</span>
     <h1>Toque no sintoma e veja um <span class="destaque">passo de 2 minutos</span></h1>
-    <p class="sub">30 cartas organizadas por sintoma, no app do celular e em PDF para imprimir. Sem curso, sem teoria: na hora da crise, você abre a carta certa e segue o passo.</p>
-    <figure class="hero-app"><img src="assets/app-tela-real.svg" alt="Tela real do aplicativo SOS Ansiedade com os 6 sintomas" fetchpriority="high"><figcaption>Tela real do app: toque no sintoma que está sentindo</figcaption></figure>
+    <p class="sub">30 cartas por sintoma no app do celular e em PDF para imprimir, com bônus inclusos. Sem curso, sem teoria: abra a carta certa e siga o passo.</p>
+    <figure class="hero-mockup"><img src="assets/hero-mockup-kit-a0ded5ec96.svg" alt="Kit completo SOS Ansiedade: aplicativo no celular, baralho de cartas, PDF no tablet e bônus" fetchpriority="high"></figure>
     <p class="preco-topo">Tudo incluso por <b>R$ 37</b> <span>· garantia de 7 dias</span></p>
     <a class="btn" href="#oferta">Quero o SOS Ansiedade →</a>
     <div class="confianca"><span>Acesso imediato</span><span>Pix e cartão</span><span>Garantia de 7 dias</span><span>Produto digital, sem envio físico</span></div>
-    <div class="img" data-imagem="mockup-hero.webp"><img src="assets/hero-mockup-kit-a0ded5ec96.svg" alt="Kit completo SOS Ansiedade com baralho, aplicativo, PDF e bônus" loading="lazy"></div>
   </div>
 </section>
 
@@ -257,6 +305,7 @@ fbq('track','ViewContent',{content_name:'SOS Ansiedade - Cartas por Sintoma',con
     <div class="carrossel" aria-label="Imagens reais dos entregáveis do SOS Ansiedade">
       <div class="carrossel-trilha"><figure class="capa-card"><img src="assets/asset-04-72422d994f.svg" alt="Imagem real completa: Baralho 30 Cartas" loading="lazy"><figcaption>Baralho 30 Cartas</figcaption></figure><figure class="capa-card"><img src="assets/asset-05-873ba9450d.svg" alt="Imagem real completa: App Interativo" loading="lazy"><figcaption>App Interativo</figcaption></figure><figure class="capa-card"><img src="assets/asset-06-3dc4c72e7d.svg" alt="Imagem real completa: PDF Imprimível + Bolso" loading="lazy"><figcaption>PDF Imprimível + Bolso</figcaption></figure><figure class="capa-card"><img src="assets/asset-07-3bc40b62c5.svg" alt="Imagem real completa: Kit Noite" loading="lazy"><figcaption>Kit Noite</figcaption></figure><figure class="capa-card"><img src="assets/asset-08-d5bf933e6a.svg" alt="Imagem real completa: Semana Calma" loading="lazy"><figcaption>Semana Calma</figcaption></figure><figure class="capa-card"><img src="assets/asset-09-2adb2c7158.svg" alt="Imagem real completa: Cartão de Emergência" loading="lazy"><figcaption>Cartão de Emergência</figcaption></figure><figure class="capa-card"><img src="assets/asset-10-45733905d1.svg" alt="Imagem real completa: Guia Depois da Crise" loading="lazy"><figcaption>Guia Depois da Crise</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-04-72422d994f.svg" alt="Imagem real completa: Baralho 30 Cartas" loading="lazy"><figcaption>Baralho 30 Cartas</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-05-873ba9450d.svg" alt="Imagem real completa: App Interativo" loading="lazy"><figcaption>App Interativo</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-06-3dc4c72e7d.svg" alt="Imagem real completa: PDF Imprimível + Bolso" loading="lazy"><figcaption>PDF Imprimível + Bolso</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-07-3bc40b62c5.svg" alt="Imagem real completa: Kit Noite" loading="lazy"><figcaption>Kit Noite</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-08-d5bf933e6a.svg" alt="Imagem real completa: Semana Calma" loading="lazy"><figcaption>Semana Calma</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-09-2adb2c7158.svg" alt="Imagem real completa: Cartão de Emergência" loading="lazy"><figcaption>Cartão de Emergência</figcaption></figure><figure class="capa-card" aria-hidden="true"><img src="assets/asset-10-45733905d1.svg" alt="Imagem real completa: Guia Depois da Crise" loading="lazy"><figcaption>Guia Depois da Crise</figcaption></figure></div>
     </div>
+    <p class="carrossel-dica">← arraste para ver tudo que você recebe →</p>
     <div class="mockups"><figure class="mockup-card"><img src="assets/asset-18-2bb03b7cf3.svg" alt="Mockup Baralho com 30 cartas por sintoma" loading="lazy"><figcaption>Baralho com 30 cartas por sintoma</figcaption></figure><figure class="mockup-card"><img src="assets/asset-19-7719c34e7a.svg" alt="Mockup Aplicativo interativo no celular" loading="lazy"><figcaption>Aplicativo interativo no celular</figcaption></figure><figure class="mockup-card"><img src="assets/asset-20-87ffef5aae.svg" alt="Mockup Kit Noite com 10 cartas" loading="lazy"><figcaption>Kit Noite com 10 cartas</figcaption></figure><figure class="mockup-card"><img src="assets/asset-21-04f86f3db9.svg" alt="Mockup Semana Calma com 7 cartas" loading="lazy"><figcaption>Semana Calma com 7 cartas</figcaption></figure><figure class="mockup-card"><img src="assets/asset-22-1d6feaa7e8.svg" alt="Mockup Cartão de emergência, guia e versão bolso" loading="lazy"><figcaption>Cartão de emergência, guia e versão bolso</figcaption></figure><figure class="mockup-card"><img src="assets/asset-23-3621a057f8.svg" alt="Mockup Guia Depois da Crise" loading="lazy"><figcaption>Guia Depois da Crise</figcaption></figure></div>
   </div>
 </section>
@@ -424,6 +473,69 @@ document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(b){b.a
 <script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async></script>
 <script>
 (function(){var v=document.getElementById('demo-video');if(!v)return;var done=false;function load(){if(done)return;done=true;fetch(v.getAttribute('data-video')).then(function(r){return r.text();}).then(function(b64){var bin=atob(b64.trim());var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);v.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));v.play().catch(function(){});}).catch(function(){});}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load();io.disconnect();}});},{rootMargin:'300px'});io.observe(v);}else{load();}})();
+</script>
+
+<script>
+/* Carrossel infinito arrastavel: anda sozinho, pausa no arraste (touch/mouse),
+   snap no card mais proximo ao soltar e retoma depois de 2s. */
+(function(){
+  var box=document.querySelector('.carrossel');
+  if(!box)return;
+  var track=box.querySelector('.carrossel-trilha');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var offset=0, half=0, step=226, dragging=false, hovering=false;
+  var startX=0, startOffset=0, lastT=0, resumeAt=0, snapAnim=null;
+  var SPEED=46; /* px por segundo, mesmo ritmo da animacao antiga */
+  function measure(){
+    half=track.scrollWidth/2;
+    var card=track.querySelector('.capa-card');
+    if(card){var gap=parseFloat(getComputedStyle(track).gap)||14;step=card.offsetWidth+gap;}
+  }
+  function wrap(x){ if(half<=0)return x; x=x%half; return x>0?x-half:x; }
+  function render(){ track.style.transform='translate3d('+offset+'px,0,0)'; }
+  function frame(t){
+    var dt=lastT?Math.min(50,t-lastT):16; lastT=t;
+    if(!dragging&&!hovering&&!reduce&&!snapAnim&&t>=resumeAt){
+      offset=wrap(offset-SPEED*dt/1000); render();
+    }
+    requestAnimationFrame(frame);
+  }
+  function snap(){
+    var target=Math.round(offset/step)*step;
+    target=wrap(target);
+    var from=offset, diff=target-from, t0=performance.now();
+    if(Math.abs(diff)<1){offset=target;render();return;}
+    snapAnim=requestAnimationFrame(function anim(t){
+      var k=Math.min(1,(t-t0)/260), e=1-Math.pow(1-k,3);
+      offset=wrap(from+diff*e); render();
+      if(k<1){snapAnim=requestAnimationFrame(anim);}
+      else{snapAnim=null;offset=target;render();}
+    });
+  }
+  box.addEventListener('pointerdown',function(e){
+    dragging=true; startX=e.clientX; startOffset=offset;
+    if(snapAnim){cancelAnimationFrame(snapAnim);snapAnim=null;}
+    box.classList.add('arrastando');
+    try{box.setPointerCapture(e.pointerId);}catch(_){}
+  });
+  box.addEventListener('pointermove',function(e){
+    if(!dragging)return;
+    offset=wrap(startOffset+(e.clientX-startX)); render();
+  });
+  function endDrag(){
+    if(!dragging)return;
+    dragging=false; box.classList.remove('arrastando');
+    snap(); resumeAt=performance.now()+2000;
+  }
+  box.addEventListener('pointerup',endDrag);
+  box.addEventListener('pointercancel',endDrag);
+  box.addEventListener('mouseenter',function(){hovering=true;});
+  box.addEventListener('mouseleave',function(){hovering=false;});
+  window.addEventListener('resize',function(){measure();offset=wrap(offset);render();});
+  measure(); render(); requestAnimationFrame(frame);
+  /* imagens podem mudar a largura ao carregar */
+  window.addEventListener('load',function(){measure();offset=wrap(offset);render();});
+})();
 </script>
 </body>
 </html>
